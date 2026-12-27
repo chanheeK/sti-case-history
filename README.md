@@ -142,7 +142,7 @@ sequenceDiagram
   - Prescriptions are shown, not confirmed administration.
   - The case list is built into the app. In practice it would come from the surveillance system (for example, MEDSS), and the app would open from the case view.
   - The demo passes the patient ID directly. In practice the app would find the patient in the EHR using the MRN or order ID that comes with the eCR and ELR.
-  - Public health staff do not have SMART access to provider EHRs today. This is a prototype that assumes that access exists.
+  - SMART access to provider EHRs is not yet common for public health staff. HL7's Helios FHIR Accelerator is piloting FHIR query and response for public health case investigation. This prototype assumes that access exists.
   - The STI code list is a fixed extract from RCTC release 2026-06-26 (`rctc-sti-codes.json`). A production version would load the current value sets from eRSD. RCTC is built to catch possible cases, so the filter may include some records that are not STI-related.
   - The case transfer link uses a public SMART Health Link demo server. A real deployment would host its own and follow the ICCR process (see Requirement 6).
 
