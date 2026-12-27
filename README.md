@@ -162,6 +162,8 @@ This app is for epidemiologists, not patients, so it may not meet the patient-fa
 
 **Limits and next steps:** this is a prototype of the clinical part of a transfer. Locating and risk information, the referral itself, and case status still go through ICCR contacts. A real implementation would follow the ICCR process, the CDC Data Security and Confidentiality Guidelines, and each state's data sharing agreement, including who receives the link and how the passcode is delivered. SMART Health Links do not verify the recipient's identity, and whether a receiving state accepts this method depends on its sharing protocol.
 
+Even if the link reaches the wrong address or number, it cannot be opened without the passcode, which makes it safer than sending records by fax or email. Going further, an exchange point for each state, managed at the national level, would make the exchange safer and more standardized.
+
 ## Files
 
 | File | Purpose |
