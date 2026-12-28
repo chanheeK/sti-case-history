@@ -148,7 +148,7 @@ sequenceDiagram
 
 ## Requirement 6: Kill the Clipboard
 
-This app is for epidemiologists, not patients, so it may not meet the patient-facing condition. It does include a sharing component for a gap epidemiologists face.
+**Requirement 6: Not applicable.** This app is for epidemiologists, not patients. It does include a sharing component for interstate case transfer, described below.
 
 **Use case:** when a patient with an STI moves to another state, the case is transferred to that state's STI program. STI programs share case information across states through ICCR (Interstate Communication Control Record) contacts, now listed on CSTE's HIV-STI out-of-jurisdiction contact board. Staff handling the case in the sending state gather locating, medical, and risk information for their own ICCR contact, who sends it to the receiving jurisdiction by a method that jurisdiction accepts.
 
